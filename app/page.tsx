@@ -391,9 +391,9 @@ function BonusesSection() {
       description: "Oefeningen per module voor jou, maar ook voor jou en je kind samen.",
     },
     {
-      title: "De Infinity Money Calculator",
+      title: "Maak het Vrijheidsplan voor je kind met de Infinity Money Calculator",
       description:
-        "Zie in één oogopslag wat jouw kind opbouwt als het nu begint met beleggen voor de lange termijn.",
+        "Rekent met het hele investeerdersleven van je kind, van zakgeld tot salaris. En laat zien wat dat kapitaal per maand oplevert, voor de rest van je kind's leven. Geen abstract eindbedrag, maar een maandinkomen dat je kind nooit hoeft te verdienen.",
     },
     {
       title: "De Generatie Fearless Startlijst",
