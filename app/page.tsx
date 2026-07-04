@@ -393,7 +393,7 @@ function BonusesSection() {
     {
       title: "Maak het Vrijheidsplan voor je kind met de Infinity Money Calculator",
       description:
-        "Een speciaal voor Generatie Fearless gebouwde rekentool: rekent met het hele investeerdersleven van je kind, van zakgeld tot salaris. En laat zien wat dat kapitaal per maand oplevert, voor de rest van je kind's leven. Geen abstract eindbedrag, maar een maandinkomen waar je kind nooit meer hoeft te werken.",
+        "Een speciaal voor Generatie Fearless gebouwde rekentool: rekent met het hele investeerdersleven van je kind, van zakgeld tot salaris. En laat zien wat dat kapitaal per maand oplevert, voor de rest van je kind's leven. Geen abstract eindbedrag, maar een maandinkomen waar je kind nooit meer voor hoeft te werken.",
     },
     {
       title: "De Generatie Fearless Startlijst",
