@@ -515,7 +515,7 @@ function FAQSection() {
     {
       question: "Ik weet zelf weinig van beleggen. Kan ik deze cursus dan wel volgen?",
       answer:
-        "Absoluut. Deze cursus is juist gemaakt voor ouders die zelf nooit iets over beleggen hebben geleerd. Ik leg alles stap voor stap uit, zonder jargon, zonder ingewikkelde theorieën. Je hoeft geen financieel expert te zijn. Sterker nog, veel ouders die deze cursus volgen leren zelf ook enorm veel. Dat is de bonus die je er gratis bij krijgt.",
+        "Absoluut. Bij deze cursus maakt het niet uit of je al iets weet van beleggen of juist niet. Het is gebouwd voor ouders die willen dat hun kind zelf begrijpt hoe geld werkt en hoe ze vermogen kunnen opbouwen. Ik leg alles stap voor stap uit, zonder jargon, zonder ingewikkelde theorieën. Je hoeft geen financieel expert te zijn. Sterker nog, veel ouders die deze cursus volgen leren zelf ook enorm veel. Dat is de bonus die je er gratis bij krijgt.",
     },
     {
       question: "Wat heb ik nodig om te beginnen?",
