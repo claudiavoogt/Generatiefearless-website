@@ -22,7 +22,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Generatie Fearless | Leer je kind beleggen",
+  title: "Generatie Fearless | Leer je kind slim met geld omgaan",
   description:
     "Geef je kind de financiële voorsprong die jij nooit kreeg. De online cursus die ouders en kinderen samen financieel slim maakt.",
 };
