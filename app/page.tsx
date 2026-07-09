@@ -456,18 +456,31 @@ function ResultSection() {
 function ReviewSection() {
   return (
     <section className="bg-navy py-16 md:py-24 px-4">
-      <div className="container mx-auto max-w-3xl">
-        <AnimatedSection>
-          <div className="max-w-[280px] mx-auto rounded-2xl overflow-hidden shadow-xl">
-            <Image
-              src="/review-inge.png"
-              alt="Review van Inge over de online academy"
-              width={1254}
-              height={1254}
-              className="w-full h-auto block"
-            />
-          </div>
-        </AnimatedSection>
+      <div className="container mx-auto max-w-4xl">
+        <div className="flex flex-col md:flex-row gap-6 md:gap-8 justify-center">
+          <AnimatedSection className="max-w-[280px] mx-auto md:mx-0 w-full">
+            <div className="rounded-2xl overflow-hidden shadow-xl">
+              <Image
+                src="/review-inge.png"
+                alt="Review van Inge over de online academy"
+                width={1254}
+                height={1254}
+                className="w-full h-auto block"
+              />
+            </div>
+          </AnimatedSection>
+          <AnimatedSection className="max-w-[280px] mx-auto md:mx-0 w-full">
+            <div className="rounded-2xl overflow-hidden shadow-xl">
+              <Image
+                src="/review-jelle.png"
+                alt="Review van Jelle over Generatie Fearless"
+                width={1254}
+                height={1254}
+                className="w-full h-auto block"
+              />
+            </div>
+          </AnimatedSection>
+        </div>
       </div>
     </section>
   )
