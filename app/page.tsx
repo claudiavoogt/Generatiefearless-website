@@ -180,6 +180,35 @@ function HeroSection() {
   )
 }
 
+function WaaromSection() {
+  return (
+    <section className="bg-paars py-16 md:py-24 px-4">
+      <div className="container mx-auto max-w-3xl text-center">
+        <AnimatedSection>
+          <p className="font-sans font-semibold text-sm uppercase tracking-[0.2em] text-mint">
+            Waarom dit belangrijk is
+          </p>
+        </AnimatedSection>
+        <AnimatedSection className="mt-6">
+          <p className="font-display italic text-2xl md:text-4xl text-white leading-tight">
+            {'"'}Had ik dit maar eerder geleerd.{'"'}
+          </p>
+        </AnimatedSection>
+        <AnimatedSection className="mt-6">
+          <p className="font-sans font-bold text-lg md:text-2xl text-white leading-relaxed max-w-2xl mx-auto">
+            Met Generatie Fearless wil ik ervoor zorgen dat de volgende generatie dat niet meer hoeft te zeggen.
+          </p>
+        </AnimatedSection>
+        <AnimatedSection className="mt-8">
+          <p className="font-serif text-white/80 text-base md:text-lg">
+            Generatie op generatie.
+          </p>
+        </AnimatedSection>
+      </div>
+    </section>
+  )
+}
+
 function PainSection() {
   const painPoints = [
     {
@@ -201,9 +230,10 @@ function PainSection() {
       <div className="container mx-auto max-w-3xl">
         <AnimatedSection>
           <p className="font-display italic text-xl md:text-2xl lg:text-3xl text-white text-center leading-relaxed">
-            {'"'}Van huis uit leerde jij niks over beleggen. Dat stopt hier.
+            {'"'}De meeste ouders hebben zelf nooit geleerd hoe geld werkt. Niet omdat het ze niet
+            interesseerde, maar omdat niemand het ze leerde.
             <br />
-            Jij kunt je kind dit wél meegeven.{'"'}
+            <span className="text-mint">Jij kunt je kind dit wél meegeven.</span>{'"'}
           </p>
         </AnimatedSection>
 
@@ -264,9 +294,12 @@ function AboutSection() {
         <AnimatedSection className="mt-8">
           <div className="font-serif text-navy/80 space-y-4 leading-relaxed">
             <p>
-              Ik ben beleggingsexpert en financieel vrijheidsmentor. 22 jaar werkte ik als zelfstandig
-              financieel adviseur voor meer dan 3.000 klanten. Ik heb van binnenuit gezien hoe het
-              financiële systeem werkt.
+              Ik ben beleggingsexpert en financieel vrijheidsmentor. En elke keer als ik met mijn
+              klanten spreek, hoor ik het opnieuw: {'"'}Had ik dit maar eerder geleerd.{'"'}
+            </p>
+            <p>
+              22 jaar werkte ik als zelfstandig financieel adviseur voor meer dan 3.000 klanten. Ik
+              heb van binnenuit gezien hoe het financiële systeem werkt.
             </p>
             <p>
               Op een gegeven moment besloot ik mijn leven om te gooien. Ik verkocht mijn bedrijf en
@@ -321,7 +354,7 @@ function CourseSection() {
     {
       title: "Het Potjessysteem",
       description:
-        "Een simpel systeem van 4 potjes dat elk kind direct kan toepassen. Zakgeld, bijbaantje, verjaardag. Alles gaat erdoorheen.",
+        "Een simpel systeem van 4 potjes dat elk kind direct kan toepassen. Zakgeld, bijbaantje, verjaardag. Alles gaat erdoorheen. Je leert waarom dit de basis is van alles, nu en in de toekomst.",
     },
     {
       title: "Geld Laten Werken",
@@ -336,7 +369,7 @@ function CourseSection() {
     {
       title: "Fearless voor Altijd",
       description:
-        "Hoe houd je de gewoonte van beleggen levend? En wat is de volgende stap als je kind groeit?",
+        "Hoe houd je het geldsysteem en beleggen levend bij je tiener? En wat is de volgende stap als je kind groeit?",
     },
   ]
 
@@ -345,7 +378,7 @@ function CourseSection() {
       <div className="container mx-auto max-w-3xl">
         <AnimatedSection>
           <h2 className="font-sans font-extrabold text-2xl md:text-3xl lg:text-4xl text-navy">
-            Wat je krijgt
+            Wat je krijgt: een online cursus
           </h2>
         </AnimatedSection>
 
@@ -760,6 +793,7 @@ export default function Home() {
       <StickyHeader />
       <HeroSection />
       <ClarifierSection />
+      <WaaromSection />
       <PainSection />
       <AboutSection />
       <CourseSection />
