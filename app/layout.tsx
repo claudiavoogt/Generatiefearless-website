@@ -22,10 +22,36 @@ const playfair = Playfair_Display({
   style: ["normal", "italic"],
 });
 
+const siteTitle = "Generatie Fearless | Leer je kind slim met geld omgaan";
+const siteDescription =
+  "Geef je kind de financiële voorsprong die jij nooit kreeg. De online cursus die ouders en kinderen samen financieel slim maakt.";
+
 export const metadata: Metadata = {
-  title: "Generatie Fearless | Leer je kind slim met geld omgaan",
-  description:
-    "Geef je kind de financiële voorsprong die jij nooit kreeg. De online cursus die ouders en kinderen samen financieel slim maakt.",
+  metadataBase: new URL("https://generatiefearless.claudiavoogt.nl"),
+  title: siteTitle,
+  description: siteDescription,
+  openGraph: {
+    title: siteTitle,
+    description: siteDescription,
+    url: "/",
+    siteName: "Generatie Fearless",
+    locale: "nl_NL",
+    type: "website",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Generatie Fearless: twee kinderen op een raket richting financiële vrijheid",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: siteTitle,
+    description: siteDescription,
+    images: ["/og-image.jpg"],
+  },
 };
 
 export default function RootLayout({
